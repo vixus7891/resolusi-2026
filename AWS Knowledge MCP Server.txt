@@ -1,0 +1,15 @@
+Berikut adalah MCP dari AWS untuk Kiro : 
+
+Website   : https://awslabs.github.io/mcp/servers/aws-knowledge-mcp-server 
+Code MCP nya : 
+fastmcp 
+
+{
+  "mcpServers": {
+    "aws-knowledge-mcp-server": {
+      "command": "uvx",
+      "args": ["fastmcp", "run", "https://knowledge-mcp.global.api.aws"]
+    }
+  }
+}
+
