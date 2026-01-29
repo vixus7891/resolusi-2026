@@ -1,0 +1,29 @@
+Berikut adalah MCP server untuk Brave Search. 
+
+Websitenya   = https://github.com/brave/brave-search-mcp-server
+
+kemudian cari dibagian "NPX".
+
+Berikut adalah Code untuk MCP Server Brave Search : 
+
+{
+  "mcpServers": {
+    "brave-search": {
+      "command": "npx",
+      "args": ["-y", "@brave/brave-search-mcp-server", "--transport", "http"],
+      "env": {
+        "BRAVE_API_KEY": "YOUR_API_KEY_HERE"
+      }
+    }
+  }
+}
+
+=============================================================================================
+
+Pada Bagian Your API KEY HERE, kita harus mendaftar terlebih dahulu di Brave Search untuk mendapat API Key nya. 
+cara daftarnya : 
+1. Buka Website ini => https://brave.com/search/api/ 
+2. kemudian lakukan Signup.
+3. setelah Signup selesai, maka buka Menu "API KEY". 
+4. kita harus melakukan Subscribe dulu (menggunakan CC dan akan dikenakan 5$, dan akan dikembalikan ke kita). 
+5. setelah Subscribe, biarpun FREE (0$), maka kita baru mendapatkan API KEY kita. 
