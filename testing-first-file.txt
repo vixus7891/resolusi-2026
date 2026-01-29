@@ -1,2 +1,4 @@
 ini adalah testing untuk membuat Text File pertama kali di Github. 
 tujuannya kedepannya adalah membuat dan menyimpan beberapa macam code untuk KIRO. 
+
+testing baris yang ketiga sebagai bahan pembelajaran History (Commit)
